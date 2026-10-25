@@ -16,7 +16,7 @@
   <li>High-Performance Server Software Development</li>
 </ul>
 <p align="left">
-  <a href="https://learn.microsoft.com/api/credentials/share/en-us/CoppermineSP-3925/A7342ECC1440EEEA?sharingId=D7C7168A83772916"><img alt="Azure Solutions Architect Expert" width="80" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg?branch=main"/></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/CoppermineSP-3925/4730B2AD8AB8CD20?sharingId=D7C7168A83772916"><img alt="Azure Solutions Architect Expert" width="80" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg?branch=main"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/CoppermineSP-3925/A7342ECC1440EEEA?sharingId=D7C7168A83772916"><img alt="Windows Server Hybrid Administrator Associate" width="80" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main"/></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/CoppermineSP-3925/E4E52AB9ACE3D5DA?sharingId=D7C7168A83772916"><img alt="Azure Administrator Associate" width="80" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main"/></a>
 </p>
