@@ -5,8 +5,8 @@
 <hr>
 <p><strong>Educations and Experiences:</strong></p>
 <ul>
-  <li>Changwon National Univ. - Information and Communication Engineering (2023 - 2024)</li>
-  <li>Changwon National Univ. - Computer Engineering (2025 - Present)</li>
+  <li>Changwon National University - Information and Communication Engineering (2023 - 2024)</li>
+  <li>Changwon National University - Computer Engineering (2025)</li>
   <li>Republic of Korea Navy CERT (October 2025 - June 2027)</li>
 </ul>
 <p><strong>Specializations:</strong></p>
