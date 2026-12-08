@@ -1,12 +1,15 @@
-<h3>Coppermine-SP</h3>
+<h3>Coppermine-SP (Yuchan Son)</h3>
 
 <span>세상과 사람을 연결하는 기술.</span>
 
 <hr>
-<p><strong>Educations and Experiences:</strong></p>
+<p><strong>Educations:</strong></p>
 <ul>
   <li>Changwon National University - Information and Communication Engineering (2023 - 2024)</li>
   <li>Changwon National University - Computer Engineering (2025)</li>
+</ul>
+<p><strong>Experiences:</strong></p>
+<ul>
   <li>Republic of Korea Navy CERT (October 2025 - June 2027)</li>
 </ul>
 <p><strong>Specializations:</strong></p>
